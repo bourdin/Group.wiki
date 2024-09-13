@@ -1,4 +1,4 @@
-## Meeting schedule
+## Meetings schedule
 * [[2024 - 2025]]
 
 ## Computer skills
