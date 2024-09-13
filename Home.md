@@ -1,5 +1,5 @@
 ## Meetings schedule
-* [[2024 - 2025]]
+* [[2024-2025]]
 
 ## Computer skills
 * [[Using ssh keys (macOS, linux)]]
