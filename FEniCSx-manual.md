@@ -31,7 +31,7 @@ Major Basix commands:
     - "bubble"
     - "iso" (P1-iso-P2)
     - "serendipity"
-    - [references for above](https://defelement.com/lists/implementations/basix.ufl.html)
+    - [references for above](https://defelement.org/lists/implementations/basix.ufl.html)
     - "HHJ" ([Hellan-Herrmann-Johnson](https://defelement.com/elements/hellan-hermann-johnson.html))
     - `basix.ElementFamily.Hermite` ([Hermite](https://defelement.com/elements/hermite.html))
   - `cell` represents the reference cell of the element; options include (use `dir(basix.CellType)`):
