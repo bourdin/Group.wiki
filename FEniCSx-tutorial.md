@@ -29,9 +29,9 @@ Adapting this tutorial from:
     You may want to include files from your computer in this container.
     To do this, add an optional argument into the previous command.
     ```
-    docker run --init -ti -v "${pwd}:/shared" -w path/to/folder/to/share -p 8888:8888 dolfinx/lab:stable
+    docker run --init -ti -v "${pwd}:/shared" -w /shared -p 8888:8888 dolfinx/lab:stable
     ```
-    `${pwd}:/shared` represents the directory in the volume to place shared folders, while `path/to/folder/to/share` is a path to the folder of files you want to include in the container.
+    `${pwd}:/shared` means that files in the current directory of the host computer will be available in `\shared` of the container.
     This option looks slightly different on Linux and Unix systems.
 
     You can also run a container through Docker Desktop.
