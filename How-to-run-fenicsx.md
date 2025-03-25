@@ -25,3 +25,11 @@
    The `-w /shared` option instructs docker to use `/shared` as the working directory. I don't know how to specify it in the docker GUI.
 
 ## Option 2: install fenicsx using conda
+* Install [anaconda or miniconda](https://www.anaconda.com/download/success) or [conda-forge](https://conda-forge.org/download/)
+* Download the fenicsx recipe [fenicsx-0.9.0.yml](assets/fenicsx-0.9.0.yml)
+* In a terminal window (see above), install fenicsx 
+   ```shell
+   conda env create -f fenicsx-0.9.0.yml
+   ```
+   There is probably a way to do that from the condo navigator if that is what you are using.
+*   
