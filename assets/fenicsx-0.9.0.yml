@@ -1,0 +1,29 @@
+# install with conda env create -f fenicsx-0.9.0.yml
+name: fenicsx-0.9.0
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - fenics-dolfinx=0.9.0
+  - matplotlib
+  - numba 
+  - sympy 
+  - scipy 
+  - pip
+  - gmsh
+  - python-gmsh
+  - pyaml
+  - pyvista
+  - jupyter
+
+  - pip:
+    - ipython 
+    - black  
+    - flake8 
+    - autoflake 
+    - ruff
+    - pyaml
+    - pandas
+    - imageio
+    - json5
+    - autopep8
