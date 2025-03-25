@@ -1,4 +1,4 @@
-## 1. Using docker
+## Option 1: using docker
 
 * Download and install [docker](https://www.docker.com/get-started/). Verify that docker is properly installed by running the following command:
 ```docker run hello-world```
@@ -23,3 +23,5 @@
    The current folder will become available as `/shared` in your container, so you may not want to do this from your home directory.
 
    The `-w /shared` option instructs docker to use `/shared` as the working directory. I don't know how to specify it in the docker GUI.
+
+## Option 2: install fenicsx using conda
