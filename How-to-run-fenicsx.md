@@ -32,4 +32,8 @@
    conda env create -f fenicsx-0.9.0.yml
    ```
    There is probably a way to do that from the condo navigator if that is what you are using.
-*  If using condo navigator, you can start a terminal window wit conda directly activated. From a regular terminal, you will need to activate the environment by typing `condo activate fenicsx-0.9.0` 
+   *  If using condo navigator, you can start a terminal window with conda directly activated. From a regular terminal, you will need to activate the environment by typing `condo activate fenicsx-0.9.0` 
+   * In either case, you can get a Jupyter notebook by typing
+   ```shell
+   Jupyter lab
+   ```
