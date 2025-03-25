@@ -4,6 +4,7 @@
 ```docker run hello-world```
 * You can now run access a Jupyter notebook with support for fenicsx in a docker container by typing the following command:
    in a terminal (`/Applications/Utilities/Terminal.app` under macOS or `Terminal` or `powershell` under windows.) 
+
    ```docker run --init -ti -v "${{pwd}}:/shared" -w /shared -p 8888:8888 dolfinx/lab:stable```
    
    You should see an output similar to:
