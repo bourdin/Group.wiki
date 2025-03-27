@@ -1,4 +1,4 @@
-Download the tutorials and supporting files [here](assets). It contains small visualization examples.
+Download a small set of python functions to plot finite element fields [here](assets/fenicsxUtils.py). 
 
 ## Tutorial 1 
 * [tutorial1.ipynb](assets/tutorial1.ipynb)
