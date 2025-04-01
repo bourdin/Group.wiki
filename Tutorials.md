@@ -1,11 +1,14 @@
-Download the tutorials and supporting files [here](assets/Math4FT3_Tutorial1-3.zip). It contains small visualization examples.
+Download a small set of python functions to plot finite element fields [here](assets/fenicsxUtils.py). 
 
 ## Tutorial 1 
+* [tutorial1.ipynb](assets/tutorial1.ipynb)
 * Solution of $-\Delta u + u = f$ on a square with homogeneous Neumann boundary conditions 
 * Fundamentals of fenicsx: meshes, UFL forms, function spaces, linear problems, IO
 
 ## Tutorial 2 
+* [tutorial2.ipynb](assets/tutorial2.ipynb)
 * Solution of $-\Delta u = f$ on a square  with Dirichlet boundary conditions 
 
 ## Tutorial 3 
+* [tutorial3.ipynb](assets/tutorial3.ipynb)
 * Solution of $-\Delta u = f$ on a square  with Dirichlet and Neumann boundary conditions 
