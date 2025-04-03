@@ -12,3 +12,6 @@ Download a small set of python functions to plot finite element fields [here](as
 ## Tutorial 3 
 * [tutorial3.ipynb](assets/tutorial3.ipynb)
 * Solution of $-\Delta u = f$ on a square  with Dirichlet and Neumann boundary conditions 
+
+## Tutorial 4
+* [LinearizedElasticity.ipynb](assets/LinearizedElasticity.ipynb)
