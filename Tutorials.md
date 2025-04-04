@@ -16,6 +16,8 @@ Download a small set of python functions to plot finite element fields [here](as
 ## Tutorial 4
 * [LinearizedElasticity.ipynb](assets/LinearizedElasticity.ipynb)
 * [LinearizedElasticity-GMSH.ipynb](assets/LinearizedElasticity-GMSH.ipynb)
+* [Beam1x10-tri.geo](assets/Beam1x10-tri.geo)
+* [Beam1x10-tri.msh](assets/Beam1x10-tri.msh)
 * [SquareHole.geo](assets/SquareHole.geo)
 * [SquareHole.msh](assets/SquareHole.msh)
 * [RectHoles.geo](assets/RectHoles.geo)
