@@ -12,6 +12,8 @@ Field[1] = MathEval;
 Field[1].F = "0.25";
 Background Field = 1;
 
+//Plane Surface(1) = {1};
+Physical Surface(10) = {1};
 Physical Line (20) = {7};
 Physical Line (30) = {8};
 Physical Line (40) = {6};
