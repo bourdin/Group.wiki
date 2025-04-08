@@ -22,3 +22,5 @@ Download a small set of python functions to plot finite element fields [here](as
 * [SquareHole.msh](assets/SquareHole.msh)
 * [RectHoles.geo](assets/RectHoles.geo)
 * [RectHoles.msh](assets/RectHoles.msh)
+* [Beam3D.geo](assets/Beam3D.geo)
+* [Beam3D.msh](assets/Beam3D.msh)
