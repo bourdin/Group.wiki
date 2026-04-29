@@ -1,6 +1,6 @@
 * Establish a tunnel between your computer and bbserv:
    ```
-   ssh -L 8080:localhost:<port> <username>@bbserv.mcmaster.ca /opt/HPC/paraview/5.11.1/bin/pvserver --sp=<port>
+   ssh -L 8080:localhost:<port> <username>@bbserv.mcmaster.ca /2/sw/HPC/paraview/ParaView-6.1.0-MPI-Linux-Python3.12-x86_64/bin/pvserver --sp=<port>
    ```
    where `port` is a number between 1000 and 2000. Each user needs their own port, so if user a uses 1234, user b should use something else.
 * Start paraview on your computer, then click on `file... Connect...`. 
