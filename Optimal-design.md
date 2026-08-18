@@ -1,9 +1,9 @@
 Some resources on optimal design and topology optimization, far from comprehensive...
 
 ## Lecture notes:
-* [[An introduction to shape and topology optimization]](https://www.dapogny.org/coursoptim.html) by Charles Dapogny and Éric Bonnetier.
-* [[Optimal design of structures]](https://www.cmap.polytechnique.fr/~allaire/course_map562.html) by Grégoire Allaire.
-* [[Introduction to shape design and control]](http://www.math.cmu.edu/%7Eshlomo/VKI-Lectures/lecture1.pdf) by Shlomo Tarzan.
+* [An introduction to shape and topology optimization](https://www.dapogny.org/coursoptim.html) by Charles Dapogny and Éric Bonnetier.
+* [Optimal design of structures](https://www.cmap.polytechnique.fr/~allaire/course_map562.html) by Grégoire Allaire.
+* [Introduction to shape design and control](http://www.math.cmu.edu/%7Eshlomo/VKI-Lectures/lecture1.pdf) by Shlomo Tarzan.
 
 ## Books
 * Bendsøe, M. and Sigmund, O. (2003). Topology Optimization: Theory, Methods and Applications. Springer, 2nd edition. [doi:10.1007/978-3-662-05086-6](https://doi.org/10.1007/978-3-662-05086-6)
