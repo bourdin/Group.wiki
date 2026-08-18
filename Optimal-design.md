@@ -1,5 +1,4 @@
-#Some resources on optimal design and topology optimization
-This is far from comprehensive...
+Some resources on optimal design and topology optimization, far from comprehensive...
 
 ## Lecture notes:
 * [[An introduction to shape and topology optimization]](https://www.dapogny.org/coursoptim.html) by Charles Dapogny and Éric Bonnetier.
