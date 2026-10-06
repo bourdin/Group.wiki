@@ -22,6 +22,7 @@ Cheryl Quenneville - studies impact injury and energy dissipation in soft tissue
 * What qualifies as an injury during an impact test?
 * Study soft tissue with quasi-static loading and look at the strain rate behavior
 * What happens when muscle is engaged during impact? How does the energy dissipate through active tissue?
+
 Ravi Selvaganapathy - mechanical engineering
 * Studies protective/puncture-resistant materials
 
