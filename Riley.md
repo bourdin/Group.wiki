@@ -27,3 +27,10 @@ Ravi Selvaganapathy - mechanical engineering
 * Studies protective/puncture-resistant materials
 
 # October 6, 2026
+Bone regrowth modeling:
+* We discussed starting with a simple case of adult bone healing.
+* RKS will do a literature search to come up with a hierarchy of complexity in bone regrowth modeling.
+* Mathematical models of bone grafts/dental implants?
+* RKS will draft an email to Dr. Stafrace -- we want to understand more about the healing process; can he recommend someone to talk to us about the biological details of CML healing process?
+
+# October 20, 2026
